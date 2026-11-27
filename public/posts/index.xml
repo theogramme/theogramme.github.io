@@ -10,15 +10,22 @@
 		
 		
 		
-			<lastBuildDate>Sat, 12 Sep 2026 15:59:14 +0200</lastBuildDate>
+			<lastBuildDate>Fri, 27 Nov 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
 			<item>
-				<title>My First Post</title>
-				<link>http://localhost:1313/posts/my-first-post/</link>
-				<pubDate>Sat, 12 Sep 2026 15:59:14 +0200</pubDate>
-				<guid>http://localhost:1313/posts/my-first-post/</guid>
-				<description>&lt;h2 id=&#34;introduction&#34;&gt;Introduction&lt;/h2&gt;&#xA;&lt;p&gt;Hi, this is my first post!&lt;/p&gt;</description>
+				<title>Procedural Stylized Terrain</title>
+				<link>http://localhost:1313/posts/procedural-stylized-terrain/</link>
+				<pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/posts/procedural-stylized-terrain/</guid>
+				<description>&lt;p&gt;I made a small procedural stylized terrain generator that uses geometric shapes with a point smoothing algorithm and mesh extrusion. It uses polyextrude by nicoversity. This was an experiment and my first try at procedural generation.&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;http://localhost:1313/images/e517ed58-18ef-4124-bf14-8a873d3e96ac_rw_1200.gif&#34; alt=&#34;&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;This function generates a set of Vector3 positions and returns them. These positions are then used to place the shapes.&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;http://localhost:1313/images/277ae83c-3d8a-4fb9-a61b-7784ead82ef4_rw_1200.jpg&#34; alt=&#34;&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;This function randomly chooses shapes from the list provided and returns them.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Walk to School</title>
+				<link>http://localhost:1313/posts/walk-to-school/</link>
+				<pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/posts/walk-to-school/</guid>
+				<description>&lt;p&gt;With Walk to School I was experimenting with the idea of how something as common as walking to school could be in a post-apocalyptic environment where school is thousand of miles away.&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;http://localhost:1313/images/ezgifcom-gif-maker(5).gif&#34; alt=&#34;&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;I decided to program a small system that changed a procedural skybox colors and its rotation:&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;http://localhost:1313/images/ezgifcom-gif-maker(6).gif&#34; alt=&#34;&#34;&gt;&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>

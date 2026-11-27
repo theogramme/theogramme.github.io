@@ -1,0 +1,28 @@
+{{ define "main" }}
+  <h1>{{ .Title }}</h1>
+  <style>
+    .post-list { list-style: none; padding: 0 0 0 40px; margin: 0; }
+    .post-list li { margin-bottom: 1rem; }
+    .post-card { display: block; text-decoration: none; color: inherit; }
+    .post-banner {
+      display: block;
+      width: 100%;
+      height: 64px;
+      object-fit: cover;
+      object-position: center;
+    }
+  </style>
+  <ul class="post-list"><br>
+    {{ range .Pages }}
+      <li>
+        <a class="post-card" href="{{ .RelPermalink }}">
+          {{ with .Params.banner }}
+            <img class="post-banner" src="{{ . }}" alt="">
+          {{ end }}
+          <span>{{ .Title }}</span>
+          <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time>
+        </a>
+      </li>
+    {{ end }}
+  </ul>
+{{ end }}

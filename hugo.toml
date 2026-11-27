@@ -32,3 +32,6 @@ url = "https://www.linkedin.com/in/leonardo-e-montes/"
   name = "Projects"
   url = "/projects/"
   weight = 2
+  
+ [markup.goldmark.renderer]
+  unsafe = true

@@ -1,24 +1,52 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
-		<title>THEOGRAMME portfolio</title>
+		<title>Home on THEOGRAMME portfolio</title>
 		<link>http://localhost:1313/</link>
-		<description>Recent content on THEOGRAMME portfolio</description>
+		<description>Recent content in Home on THEOGRAMME portfolio</description>
 		<generator>Hugo</generator>
 		<language>en-us</language>
 		
 		
 		
 		
-			<lastBuildDate>Sat, 12 Sep 2026 15:59:14 +0200</lastBuildDate>
+			<lastBuildDate>Fri, 27 Nov 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
 			<item>
-				<title>My First Post</title>
-				<link>http://localhost:1313/posts/my-first-post/</link>
-				<pubDate>Sat, 12 Sep 2026 15:59:14 +0200</pubDate>
-				<guid>http://localhost:1313/posts/my-first-post/</guid>
-				<description>&lt;h2 id=&#34;introduction&#34;&gt;Introduction&lt;/h2&gt;&#xA;&lt;p&gt;Hi, this is my first post!&lt;/p&gt;</description>
+				<title>Bytevoids</title>
+				<link>http://localhost:1313/projects/bytevoids/</link>
+				<pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/projects/bytevoids/</guid>
+				<description>&lt;p&gt;Bytevoids is a small project made in 1 month for a school assignment. It&amp;rsquo;s heavily inspired by Gummi ship missions from Kingdom Hearts and partially inspired by the visuals from Tron 1982.&lt;/p&gt;&#xA;&lt;p&gt;The main objective of the game is to reach the finish line of each level. The player can get up to 16 minions that shoot homing lasers by picking them up during the levels.&lt;/p&gt;&#xA;&lt;p&gt;Here&amp;rsquo;s a small 1 minute vídeo of the first level (volume warning)&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>El Efecto de los Deseos</title>
+				<link>http://localhost:1313/projects/el-efecto-de-los-deseos/</link>
+				<pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/projects/el-efecto-de-los-deseos/</guid>
+				<description>&lt;p&gt;El Efecto de los Deseos es una experiencia virtual interactiva diseñada con Unity 3D, Blender y Adobe Photoshop, como parte de un taller grupal de vídeo experimental llamado &lt;a href=&#34;https://loop-barcelona.com/activity/fenomenos-imaginarios/&#34;&gt;Fenómenos Imaginarios&lt;/a&gt;, fruto de una colaboración entre FASE, &lt;a href=&#34;https://torrebarrina.l-h.cat/&#34;&gt;Torrebarrina&lt;/a&gt; y el &lt;a href=&#34;http://loop-barcelona.com/&#34;&gt;Festival LOOP de Barcelona&lt;/a&gt;; y los artistas &lt;a href=&#34;http://pacochanivet.com/&#34;&gt;Paco Chanivet&lt;/a&gt;, &lt;a href=&#34;http://miquelgarcia.net/&#34;&gt;Miquel García&lt;/a&gt; y Matteo Guidi como coordinadores del proyecto. El Efecto de los Deseos es una de las piezas expuestas.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://loop-barcelona.com/activity/fenomenos-imaginarios/&#34;&gt;Project Site&lt;/a&gt;&lt;/p&gt;&#xA;&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/R_5hGZ2yLHY?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;</description>
+			</item>
+			<item>
+				<title>Procedural Stylized Terrain</title>
+				<link>http://localhost:1313/posts/procedural-stylized-terrain/</link>
+				<pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/posts/procedural-stylized-terrain/</guid>
+				<description>&lt;p&gt;I made a small procedural stylized terrain generator that uses geometric shapes with a point smoothing algorithm and mesh extrusion. It uses polyextrude by nicoversity. This was an experiment and my first try at procedural generation.&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;http://localhost:1313/images/e517ed58-18ef-4124-bf14-8a873d3e96ac_rw_1200.gif&#34; alt=&#34;&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;This function generates a set of Vector3 positions and returns them. These positions are then used to place the shapes.&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;http://localhost:1313/images/277ae83c-3d8a-4fb9-a61b-7784ead82ef4_rw_1200.jpg&#34; alt=&#34;&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;This function randomly chooses shapes from the list provided and returns them.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Timeless Valley</title>
+				<link>http://localhost:1313/projects/timeless-valley/</link>
+				<pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/projects/timeless-valley/</guid>
+				<description>&lt;p&gt;Timeless Valley is a short walk simulator in which you take control of a humble worker whose job is the retrieval of items that are long gone.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Controls:&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;wasd - walking&lt;/li&gt;&#xA;&lt;li&gt;left click - activate/deactivate the visor&lt;/li&gt;&#xA;&lt;li&gt;right click - recomponse torn items&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Find fragmented items with the visor. Upon retrieving one, you will receive a call. Retrieve all items to finish the game.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Credits:&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Modelling, story, programming &amp;amp; design by me&lt;/li&gt;&#xA;&lt;li&gt;Textures from &lt;a href=&#34;https://www.textures.com/&#34;&gt;https://www.textures.com/&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;Music from &lt;a href=&#34;https://audionautix.com/&#34;&gt;https://audionautix.com/&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;Most sounds made with sfxia &lt;a href=&#34;https://rxi.itch.io/sfxia&#34;&gt;https://rxi.itch.io/sfxia&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;Additional sound effects from &lt;a href=&#34;https://www.zapsplat.com&#34;&gt;https://www.zapsplat.com&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;img src=&#34;http://localhost:1313/images/528e0237-2b86-4ae9-b472-505b77b026e0_rw_1200.jpg&#34; alt=&#34;&#34;&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Walk to School</title>
+				<link>http://localhost:1313/posts/walk-to-school/</link>
+				<pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/posts/walk-to-school/</guid>
+				<description>&lt;p&gt;With Walk to School I was experimenting with the idea of how something as common as walking to school could be in a post-apocalyptic environment where school is thousand of miles away.&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;http://localhost:1313/images/ezgifcom-gif-maker(5).gif&#34; alt=&#34;&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;I decided to program a small system that changed a procedural skybox colors and its rotation:&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;http://localhost:1313/images/ezgifcom-gif-maker(6).gif&#34; alt=&#34;&#34;&gt;&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>About</title>
