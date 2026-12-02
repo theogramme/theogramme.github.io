@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 
-    <head><title>Projects &ndash; THEOGRAMME portfolio</title>
+    <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script><title>Projects &ndash; THEOGRAMME portfolio</title>
 <meta name="description" content="self-taught amateur game developer who loves experimental designs and weird, innovative ways of creating art through code">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta charset="UTF-8"/>
@@ -21,7 +21,7 @@
 
 
 
-<link rel="stylesheet" href="/css/custom.min.e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855.css" integrity="sha256-47DEQpj8HBSa&#43;/TImW&#43;5JCeuQeRkm5NMpJWZG3hSuFU=">
+<link rel="stylesheet" href="/css/custom.min.d99b1e51583daad44f60c869fe7f6d6642c23f21c9f75a9b1daee284b3e628db.css" integrity="sha256-2ZseUVg9qtRPYMhp/n9tZkLCPyHJ91qbHa7ihLPmKNs=">
 
 
 
@@ -30,11 +30,11 @@
 
 
 
-<link rel="alternate" type="application/rss+xml" href="https://theogramme.github.io/projects/index.xml" title="THEOGRAMME portfolio">
+<link rel="alternate" type="application/rss+xml" href="http://localhost:1313/projects/index.xml" title="THEOGRAMME portfolio">
 
 
 <meta property="og:title" content="Projects &ndash; THEOGRAMME portfolio" />
-<meta property="og:url" content="https://theogramme.github.io/projects/" />
+<meta property="og:url" content="http://localhost:1313/projects/" />
 
   
     <meta property="og:description" content="self-taught amateur game developer who loves experimental designs and weird, innovative ways of creating art through code"/> 
@@ -49,46 +49,107 @@
 
             <header class="page__header"><nav class="page__nav main-nav">
     <ul>
-      <li class="nomarker"><h1 class="page__logo"><a href="https://theogramme.github.io/" class="page__logo-inner">THEOGRAMME portfolio</a></h1></li>
+      <li class="nomarker"><h1 class="page__logo"><a href="http://localhost:1313/" class="page__logo-inner" style="background: none; padding: 0;"><img src="/images/logo.png" alt="THEOGRAMME portfolio" style="height: 40px; position: relative; top: 6px;"></a></h1></li>
     
     
-    <li class="main-nav__item"><a class="nav-main-item" href="https://theogramme.github.io/posts/" title="">Posts</a></li>
+    <li class="main-nav__item"><a class="nav-main-item" href="http://localhost:1313/posts/" title="">Posts</a></li>
     
-    <li class="main-nav__item"><a class="nav-main-item active" href="https://theogramme.github.io/projects/" title="">Projects</a></li>
+    <li class="main-nav__item"><a class="nav-main-item active" href="http://localhost:1313/projects/" title="">Projects</a></li>
+    
+    <li class="main-nav__item"><a class="nav-main-item" href="http://localhost:1313/jam-games/" title="">Jam-games</a></li>
     
     </ul>
-</nav>
-
-</header>
+</nav></header>
 
             <section class="page__body">
   <h1>Projects</h1>
   <style>
-    .post-grid {
+    .post-list {
       list-style: none;
       padding: 0 0 0 40px;
       margin: 0;
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-      gap: 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
     }
-    .post-card { display: block; text-decoration: none; color: inherit; }
+    .post-card {
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+      text-decoration: none;
+      color: inherit;
+    }
     .post-banner {
-      display: block;
-      width: 100%;
+      flex-shrink: 0;
+      width: 160px;
       aspect-ratio: 1 / 1;
       object-fit: cover;
       object-position: center;
     }
+    .post-title {
+      display: block;
+      font-weight: bold;
+      margin-bottom: 0.3rem;
+    }
+    .post-date {
+      display: block;
+      opacity: 0.7;
+      margin-bottom: 0.3rem;
+    }
+    .post-description {
+      display: block;
+    }
   </style>
-  <ul class="post-grid">
+  <ul class="post-list">
+    
+      <li>
+        <a class="post-card" href="/projects/the-masculine-urge/">
+          
+            <img class="post-banner" src="/images/kRHPnf.png" alt="">
+          
+          <div>
+            <span class="post-title">The Masculine Urge [playable]</span>
+            
+              <span class="post-date">2024-01-01</span>
+            
+            
+              <span class="post-description">Headache-inducing experience for the bravest of souls. Made in 2 months.</span>
+            
+          </div>
+        </a>
+      </li>
     
       <li>
         <a class="post-card" href="/projects/bytevoids/">
           
             <img class="post-banner" src="/images/7fbee776-1331-4017-a7a8-9e2773efbd29_o.jpg" alt="">
           
-          <span>Bytevoids</span>
+          <div>
+            <span class="post-title">Bytevoids</span>
+            
+              <span class="post-date">2022-01-01</span>
+            
+            
+              <span class="post-description">Small rail-shooter shmup inspired in Gummi ships from Kingdom Hearts. Made in 1 month for a school assignment.</span>
+            
+          </div>
+        </a>
+      </li>
+    
+      <li>
+        <a class="post-card" href="/projects/ashlands/">
+          
+            <img class="post-banner" src="/images/ahsaocp175610.png" alt="">
+          
+          <div>
+            <span class="post-title">Ashlands [playable]</span>
+            
+              <span class="post-date">2021-01-01</span>
+            
+            
+              <span class="post-description">Find and capture the 15 ghosts of the past with your photo camera.</span>
+            
+          </div>
         </a>
       </li>
     
@@ -97,16 +158,15 @@
           
             <img class="post-banner" src="/images/de7dc510-da27-4210-9920-0c575e47511d_o-crop-u826.jpg" alt="">
           
-          <span>El Efecto de los Deseos</span>
-        </a>
-      </li>
-    
-      <li>
-        <a class="post-card" href="/projects/timeless-valley/">
-          
-            <img class="post-banner" src="/images/90dfaee5-c6b1-4ac9-9ef2-5c95a40fb3e9_o-crop-u843.jpg" alt="">
-          
-          <span>Timeless Valley</span>
+          <div>
+            <span class="post-title">El Efecto de los Deseos</span>
+            
+              <span class="post-date">2019-11-24</span>
+            
+            
+              <span class="post-description">Interactive virtual experience displayed at LOOP Festival in Barcelona. Made in 1-2 weeks.</span>
+            
+          </div>
         </a>
       </li>
     
@@ -156,6 +216,8 @@
     
       
         
+      
+    
       
     
     

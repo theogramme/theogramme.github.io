@@ -33,5 +33,10 @@ url = "https://www.linkedin.com/in/leonardo-e-montes/"
   url = "/projects/"
   weight = 2
   
+ [[menus.main]]
+  name = "Jam-games"
+  url = "/jam-games/"
+  weight = 3
+  
  [markup.goldmark.renderer]
   unsafe = true

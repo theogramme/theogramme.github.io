@@ -1,0 +1,33 @@
+{{ define "main" }}
+  <h1>{{ .Title }}</h1>
+  <style>
+    .post-grid {
+      list-style: none;
+      padding: 0 0 0 40px;
+      margin: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 1rem;
+    }
+    .post-card { display: block; text-decoration: none; color: inherit; }
+    .post-banner {
+      display: block;
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      object-position: center;
+    }
+  </style>
+  <ul class="post-grid">
+    {{ range .Pages }}
+      <li>
+        <a class="post-card" href="{{ .RelPermalink }}">
+          {{ with .Params.banner }}
+            <img class="post-banner" src="{{ . }}" alt="">
+          {{ end }}
+          <span>{{ .Title }}</span>
+        </a>
+      </li>
+    {{ end }}
+  </ul>
+{{ end }}

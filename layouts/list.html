@@ -12,15 +12,17 @@
       object-position: center;
     }
   </style>
-  <ul class="post-list"><br>
-    {{ range .Pages }}
+  <ul class="post-list">
+    {{ range .Pages.ByDate.Reverse }}
       <li>
         <a class="post-card" href="{{ .RelPermalink }}">
           {{ with .Params.banner }}
             <img class="post-banner" src="{{ . }}" alt="">
           {{ end }}
-          <span>{{ .Title }}</span>
-          <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time>
+          <div style="display: flex; flex-direction: row; align-items: baseline; gap: 0.75rem;">
+            <span>{{ .Title }}</span>
+            <time style="display: inline; opacity: 0.7;" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
+          </div>
         </a>
       </li>
     {{ end }}

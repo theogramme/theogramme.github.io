@@ -1,9 +1,9 @@
 ---
-title: "Timeless Valley"
-date: 2026-11-27
+title: "Timeless Valley [playable]"
+date: 2021-06-26
 draft: false
 categories: []
-banner: "/images/90dfaee5-c6b1-4ac9-9ef2-5c95a40fb3e9_o-crop-u843.jpg"
+banner: "/images/HGfJxz.png"
 ---
 
 Timeless Valley is a short walk simulator in which you take control of a humble worker whose job is the retrieval of items that are long gone.

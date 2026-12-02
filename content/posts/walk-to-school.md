@@ -1,9 +1,9 @@
 ---
 title: "Walk to School"
-date: 2026-11-27
+date: 2022-08-12
 draft: false
 categories: []
-banner: "/images/ezgifcom-gif-maker(5).gif"
+banner: "/images/73hgsj7452msnhbx.png"
 ---
 
 With Walk to School I was experimenting with the idea of how something as common as walking to school could be in a post-apocalyptic environment where school is thousand of miles away.

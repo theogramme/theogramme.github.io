@@ -3,7 +3,7 @@ title: "Procedural Stylized Terrain"
 date: 2026-11-27
 draft: false
 categories: []
-banner: "/images/cf9ad7ae-909d-4bca-a17c-942da8b96fe1_rw_1200.gif"
+banner: "/images/shdguy2837629.png"
 ---
 
 I made a small procedural stylized terrain generator that uses geometric shapes with a point smoothing algorithm and mesh extrusion. It uses polyextrude by nicoversity. This was an experiment and my first try at procedural generation.

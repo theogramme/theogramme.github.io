@@ -1,31 +1,58 @@
 {{ define "main" }}
   <h1>{{ .Title }}</h1>
   <style>
-    .post-grid {
+    .post-list {
       list-style: none;
       padding: 0 0 0 40px;
       margin: 0;
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-      gap: 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
     }
-    .post-card { display: block; text-decoration: none; color: inherit; }
+    .post-card {
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+      text-decoration: none;
+      color: inherit;
+    }
     .post-banner {
-      display: block;
-      width: 100%;
+      flex-shrink: 0;
+      width: 160px;
       aspect-ratio: 1 / 1;
       object-fit: cover;
       object-position: center;
     }
+    .post-title {
+      display: block;
+      font-weight: bold;
+      margin-bottom: 0.3rem;
+    }
+    .post-date {
+      display: block;
+      opacity: 0.7;
+      margin-bottom: 0.3rem;
+    }
+    .post-description {
+      display: block;
+    }
   </style>
-  <ul class="post-grid">
+  <ul class="post-list">
     {{ range .Pages }}
       <li>
         <a class="post-card" href="{{ .RelPermalink }}">
           {{ with .Params.banner }}
             <img class="post-banner" src="{{ . }}" alt="">
           {{ end }}
-          <span>{{ .Title }}</span>
+          <div>
+            <span class="post-title">{{ .Title }}</span>
+            {{ if not .Date.IsZero }}
+              <span class="post-date">{{ .Date.Format "2006-01-02" }}</span>
+            {{ end }}
+            {{ with .Params.description }}
+              <span class="post-description">{{ . }}</span>
+            {{ end }}
+          </div>
         </a>
       </li>
     {{ end }}

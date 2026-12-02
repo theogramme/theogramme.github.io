@@ -1,9 +1,10 @@
 ---
 title: "Bytevoids"
-date: 2026-11-27
+date: 2022-01-01
 draft: false
 categories: []
 banner: "/images/7fbee776-1331-4017-a7a8-9e2773efbd29_o.jpg"
+description: "Small rail-shooter shmup inspired in Gummi ships from Kingdom Hearts. Made in 1 month for a school assignment."
 ---
 
 Bytevoids is a small project made in 1 month for a school assignment. It's heavily inspired by Gummi ship missions from Kingdom Hearts and partially inspired by the visuals from Tron 1982.

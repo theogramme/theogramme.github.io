@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Jam-Games on THEOGRAMME portfolio</title>
+		<link>http://localhost:1313/jam-games/</link>
+		<description>Recent content in Jam-Games on THEOGRAMME portfolio</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 01 Aug 2024 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/jam-games/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Data Deiridh [playable]</title>
+				<link>http://localhost:1313/jam-games/data-deiridh/</link>
+				<pubDate>Thu, 01 Aug 2024 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/jam-games/data-deiridh/</guid>
+				<description>&lt;p&gt;Sing, consume, moan and forget.&lt;/p&gt;&#xA;&lt;p&gt;Submitted to the &lt;a href=&#34;https://itch.io/jam/summer-dream-jam-2024/&#34;&gt;MIDSUMMER NIGHT&amp;rsquo;s DREAM JAM. [MMXXIV.]&lt;/a&gt; and made in 11 days.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;NSFW warning:&lt;/strong&gt; nudity and sexual themes.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Lore:&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;You are an Irish sailor captured by an enchanting floating mermaid, a mystical being whose survival depends on a host she meticulously selects. Bound together by a soul chord, a magical artifact linking your genitals, your souls become one. From the moment you&amp;rsquo;re connected, your fates are sealed for eternity.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Feydome [playable]</title>
+				<link>http://localhost:1313/jam-games/feydome/</link>
+				<pubDate>Tue, 26 Sep 2023 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/jam-games/feydome/</guid>
+				<description>&lt;p&gt;&lt;strong&gt;FEYDOME&lt;/strong&gt; is a short, almost relaxing game about exploring an abandoned world and finding clothing items to customize a playable fairy. It was made for the DreadXP End of Summer Bone Jam in slightly less than 14 days.&lt;/p&gt;&#xA;&lt;p&gt;You can jump and fly for up to 2 seconds (or maybe 1.98 seconds, because of a possible bug).&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Controls:&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;left joystick / wasd - move&lt;/li&gt;&#xA;&lt;li&gt;right joystick / LT &amp;amp; RT / q &amp;amp; e - rotate camera&lt;/li&gt;&#xA;&lt;li&gt;A / X / spacebar - jump/fly/slow fall&lt;/li&gt;&#xA;&lt;li&gt;start / esc - pause&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;strong&gt;Guide:&lt;/strong&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Timeless Valley [playable]</title>
+				<link>http://localhost:1313/jam-games/timeless-valley/</link>
+				<pubDate>Sat, 26 Jun 2021 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/jam-games/timeless-valley/</guid>
+				<description>&lt;p&gt;Timeless Valley is a short walk simulator in which you take control of a humble worker whose job is the retrieval of items that are long gone.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Controls:&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;wasd - walking&lt;/li&gt;&#xA;&lt;li&gt;left click - activate/deactivate the visor&lt;/li&gt;&#xA;&lt;li&gt;right click - recomponse torn items&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Find fragmented items with the visor. Upon retrieving one, you will receive a call. Retrieve all items to finish the game.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Credits:&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Modelling, story, programming &amp;amp; design by me&lt;/li&gt;&#xA;&lt;li&gt;Textures from &lt;a href=&#34;https://www.textures.com/&#34;&gt;https://www.textures.com/&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;Music from &lt;a href=&#34;https://audionautix.com/&#34;&gt;https://audionautix.com/&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;Most sounds made with sfxia &lt;a href=&#34;https://rxi.itch.io/sfxia&#34;&gt;https://rxi.itch.io/sfxia&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;Additional sound effects from &lt;a href=&#34;https://www.zapsplat.com&#34;&gt;https://www.zapsplat.com&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;img src=&#34;http://localhost:1313/images/528e0237-2b86-4ae9-b472-505b77b026e0_rw_1200.jpg&#34; alt=&#34;&#34;&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>
