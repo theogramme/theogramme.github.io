@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Mon, 01 Jan 2024 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Thu, 31 Jul 2025 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="http://localhost:1313/projects/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Heartworm [playable]</title>
+				<link>http://localhost:1313/projects/heartworm/</link>
+				<pubDate>Thu, 31 Jul 2025 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/projects/heartworm/</guid>
+				<description>&lt;p&gt;&lt;em&gt;Heartworm&lt;/em&gt; is a retro psychological survival horror game, a tribute to the low-fidelity look of &amp;rsquo;90s classics, about the memories we keep and the ones we wish we could forget.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://store.steampowered.com/app/1257030/Heartworm/&#34;&gt;Steam link&lt;/a&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;my-role&#34;&gt;My role&lt;/h2&gt;&#xA;&lt;p&gt;I worked on the game as a programmer, mainly on:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;The three bosses (the spider, the deer and the tape keeper)&lt;/li&gt;&#xA;&lt;li&gt;Most enemies (wolves, statues and mannequins)&lt;/li&gt;&#xA;&lt;li&gt;The safe box system&lt;/li&gt;&#xA;&lt;li&gt;In-game configuration data and menu&lt;/li&gt;&#xA;&lt;li&gt;File menu to read notes gathered through the game&lt;/li&gt;&#xA;&lt;li&gt;Minor general game development tasks like bug fixing&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;credits&#34;&gt;Credits&lt;/h2&gt;&#xA;&lt;p&gt;Developed by Vincent Adinolfi. Published by DreadXP.&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>The Masculine Urge [playable]</title>
 				<link>http://localhost:1313/projects/the-masculine-urge/</link>
