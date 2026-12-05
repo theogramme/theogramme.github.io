@@ -7,7 +7,9 @@ banner: "/images/kRHPnf.png"
 description: "Headache-inducing experience for the bravest of souls. Made in 2 months."
 ---
 
-The Masculine Urge is a trap game in which you have to find hidden traps.
+![](/images/kRHPnf.png)
+
+The Masculine Urge is a trap game in which you have to find hidden traps. Download and play it from Itch.io [here](https://theogramme.itch.io/the-masculine-urge).
 
 **Features and warnings:**
 
@@ -18,6 +20,8 @@ The Masculine Urge is a trap game in which you have to find hidden traps.
 - Frequent profanities
 - Suggestive themes
 - Depictions of baldness (alopecia)
+
+![](/images/FFMzlB.png)
 
 **Guide:**
 
@@ -33,10 +37,6 @@ Your task is to gather enough sperm to progress to the next level. To do this, u
 - Give up - clicking on the tile where the puppet is makes it die immediately.
 
 To finish the game, you must get 100 sperm and cross any door. This activates the final sequence, a cinematic of less than a minute with disturbing content.
-
-**Message:**
-
-If you find any issue that is not related to the game's themes, let me know and I'll try to fix it as soon as possible.
 
 **Credits:**
 

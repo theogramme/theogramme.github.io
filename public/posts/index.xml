@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Fri, 27 Nov 2026 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Synchronizing music with UI</title>
+				<link>http://localhost:1313/posts/synchronizing-music-with-ui/</link>
+				<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/posts/synchronizing-music-with-ui/</guid>
+				<description>&lt;p&gt;In this project, chords play on the background. The game reads an arpeggio from a .midi file synchronized with music. Each star represents a note within that arpeggio. The stars can change color, which plays different notes. That way, music changes dynamically along with the stars. The idea was that stars represent the state of the world, like a &amp;ldquo;world constellation&amp;rdquo;. Based on player&amp;rsquo;s actions, the constellation changes.&lt;/p&gt;&#xA;&lt;video width=&#34;100%&#34; controls&gt;&#xD;&#xA;  &lt;source src=&#34;http://localhost:1313/videos/gj9fXcrlCd.webm&#34; type=&#34;video/webm&#34;&gt;&#xD;&#xA;  Your browser does not support the video tag.&#xD;&#xA;&lt;/video&gt;&#xD;&#xA;&lt;p&gt;Here&amp;rsquo;s a small peek at how the function that processes the notes (written in Godot 4.6 GDScript):&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>Procedural Stylized Terrain</title>
 				<link>http://localhost:1313/posts/procedural-stylized-terrain/</link>
@@ -25,7 +32,7 @@
 				<link>http://localhost:1313/posts/depth-sorting-in-2d/</link>
 				<pubDate>Sun, 22 Feb 2026 00:00:00 +0000</pubDate>
 				<guid>http://localhost:1313/posts/depth-sorting-in-2d/</guid>
-				<description>&lt;p&gt;Rendering a depth map as part as your prerendered background allows you to simulate 3D depth sorting with 2D sprites. I had to create a custom &amp;ldquo;depth&amp;rdquo;, which is not actual depth (camera to fragment distance) but the values along an axis. I then map the sprite Y position to the depth map range and it allows me to perform this neat effect.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Rendering a depth map as part as your prerendered background allows you to simulate 3D depth sorting with 2D sprites. I had to create a custom &amp;ldquo;depth&amp;rdquo;, which is not actual depth (camera to fragment distance) but the values along an axis. I then map the sprite Y position to the depth map range and it allows me to perform this neat effect.&lt;/p&gt;&#xA;&lt;iframe src=&#34;https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7431374171559002112?compact=1&#34; height=&#34;399&#34; width=&#34;504&#34; frameborder=&#34;0&#34; allowfullscreen=&#34;&#34; title=&#34;Embedded post&#34;&gt;&lt;/iframe&gt;</description>
 			</item>
 			<item>
 				<title>Walk to School</title>
